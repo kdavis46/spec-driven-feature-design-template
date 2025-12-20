@@ -1,4 +1,4 @@
-# Kudos Feature — Spec-Driven Development Case Study
+# Gratitude Feature — Spec-Driven Development Case Study
 
 ## Overview
 
@@ -6,7 +6,7 @@ This project demonstrates a **spec-driven, planning-first approach** to building
 
 Rather than starting with code, the focus is on transforming an ambiguous business request into a **formal specification and testable behaviors** that govern implementation.
 
-The feature modeled is an internal **Kudos system** that allows employees to recognize colleagues while ensuring moderation, auditability, and abuse prevention.
+The feature modeled is an internal **Gratitude system** that allows employees to recognize colleagues while ensuring moderation, auditability, and abuse prevention.
 
 ---
 
