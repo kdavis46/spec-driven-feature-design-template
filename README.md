@@ -14,7 +14,7 @@ The feature modeled is an internal **Gratitude system** that allows employees to
 
 The original request was intentionally vague:
 
-> “We need a way for people to give kudos to each other.”
+> “We need a way for people to give kudos and show gratitude to each other.”
 
 This project shows how a developer acting as an **AI Architect** can:
 - Clarify requirements
